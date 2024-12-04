@@ -1,17 +1,4 @@
-function performSearch(event) {
-    event.preventDefault();
-    const query = document.getElementById('searchInput').value.toLowerCase();
-    const content = document.getElementById('content');
-    const elements = content.querySelectorAll('h1, h2, p, li');
-  
-    elements.forEach(element => {
-      if (element.textContent.toLowerCase().includes(query)) {
-        element.style.backgroundColor = 'yellow';
-      } else {
-        element.style.backgroundColor = '';
-      }
-    });
-  }
+
   
   function storeAnswer(question, answer) {
     let quizData = JSON.parse(localStorage.getItem('quizData')) || {};

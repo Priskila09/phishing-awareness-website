@@ -3,10 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Phishing Awareness Learning</title>
+    <title>PhishInfo - Learning</title>
 
     <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
     <link rel="stylesheet" href="../styles/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   </head>
   <body>
     <!-- Navbar -->
@@ -42,7 +43,9 @@
               <a class="nav-link" href="index.html">Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="learning.html">Learning</a>
+              <a class="nav-link active" href="learning-landing.html"
+                >Learning</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="quiz.html">Quiz</a>
@@ -52,145 +55,7 @@
       </div>
     </nav>
 
-    <div class="container mt-5 content-wrapper">
-      <!-- Section 1: What Is Phishing -->
-      <div id="section-1" class="learning-section active">
-        <h1 class="section-heading">What Is Phishing, Exactly?</h1>
-        <div class="text-center fade-in-content">
-          <img
-            src="../assets/images/phishing_overview.jpg"
-            alt="Phishing Overview"
-            class="phishing-image"
-          />
-        </div>
-        <p class="fade-in-content">
-          Phishing is a type of online scam where attackers impersonate
-          legitimate institutions via email, phone, or text message to lure
-          individuals into providing sensitive information such as personally
-          identifiable information, banking, and credit card details, and
-          passwords. These attacks can have serious consequences, leading to
-          identity theft, financial loss, and unauthorized access to personal
-          and corporate information.
-        </p>
-      </div>
-
-      <!-- Section 2: Types of Phishing Attacks -->
-      <div id="section-2" class="learning-section">
-        <h1 class="section-heading">Types of Phishing Attacks</h1>
-        <div class="video-container fade-in-content">
-          <iframe
-            src="https://youtu.be/bGc5lGxzMQw?si=zeTrG6otgnmfdTqJ"
-            title="Phishing Attack Types"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <ul class="fade-in-content">
-          <li>
-            <strong>Email Phishing:</strong> The most common type of phishing
-            where attackers send fraudulent emails designed to look like they
-            come from legitimate sources.
-          </li>
-          <li>
-            <strong>Spear Phishing:</strong> Targeted phishing attacks that
-            focus on a specific individual or organization.
-          </li>
-          <li>
-            <strong>Smishing:</strong> Phishing attempts that use SMS text
-            messages to deceive recipients into revealing personal information.
-          </li>
-          <li>
-            <strong>Vishing:</strong> Phishing attacks that take place over
-            phone calls, where attackers pretend to be from legitimate
-            organizations.
-          </li>
-          <li>
-            <strong>Clone Phishing:</strong> A type of phishing where attackers
-            create a near-identical replica of a previously delivered legitimate
-            email.
-          </li>
-        </ul>
-      </div>
-
-      <!-- Section 3: How to Recognize Phishing Attacks -->
-      <div id="section-3" class="learning-section">
-        <h1 class="section-heading">How to Recognize Phishing Attacks</h1>
-        <ul class="fade-in-content">
-          <li>
-            <strong>Suspicious Links:</strong> Always hover over links to verify
-            their destination before clicking.
-          </li>
-          <li>
-            <strong>Generic Greetings:</strong> Phishing emails often use
-            generic greetings like "Dear Customer" or "Dear User".
-          </li>
-          <li>
-            <strong>Spelling and Grammar Errors:</strong> Many phishing emails
-            contain spelling, punctuation, and grammatical errors.
-          </li>
-          <li>
-            <strong>Urgency or Threats:</strong> Phishing attacks often create a
-            sense of urgency or fear.
-          </li>
-          <li>
-            <strong>Unexpected Attachments:</strong> Emails with unexpected
-            attachments should be treated with caution.
-          </li>
-        </ul>
-      </div>
-
-      <!-- Section 4: How to Prevent Phishing -->
-      <div id="section-4" class="learning-section">
-        <h1 class="section-heading">How to Prevent Phishing</h1>
-        <ul class="fade-in-content">
-          <li>
-            <strong>Verify the Source:</strong> Always verify the sender's email
-            address or phone number before responding to any suspicious message.
-          </li>
-          <li>
-            <strong>Use Two-Factor Authentication (2FA):</strong> Adds an extra
-            layer of security to your accounts.
-          </li>
-          <li>
-            <strong>Keep Software Up-to-Date:</strong> Ensure that your
-            operating system, antivirus, and applications are regularly updated
-            to prevent vulnerabilities.
-          </li>
-          <li>
-            <strong>Don't Click Unknown Links:</strong> Avoid clicking links
-            from unknown or unsolicited messages.
-          </li>
-          <li>
-            <strong>Educate Yourself and Others:</strong> Stay informed about
-            phishing techniques and educate those around you.
-          </li>
-        </ul>
-      </div>
-
-      <div id="section-5" class="learning-section">
-        <h1 class="section-heading">
-          What to Do If You Become a Victim of Phishing
-        </h1>
-        <ul class="fade-in-content">
-          <li>
-            Change your passwords immediately, particularly for affected
-            accounts.
-          </li>
-          <li>
-            Notify your bank if financial information has been compromised and
-            monitor for unauthorized transactions.
-          </li>
-          <li>
-            Report the phishing attempt to your email provider or IT department.
-          </li>
-          <li>
-            Run an antivirus scan on your device to ensure no malware was
-            installed.
-          </li>
-        </ul>
-      </div>
-
+    <div class="container-fluid content-wrapper" style="max-width: 1200px">
       <div class="section-buttons">
         <button class="btn btn-primary" id="prevBtn" onclick="prevSection()">
           <i class="fas fa-arrow-left">&lsaquo;</i>
@@ -225,10 +90,596 @@
         >
           5
         </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(6)"
+        >
+          6
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(7)"
+        >
+          7
+        </button>
         <button class="btn btn-primary" id="nextBtn" onclick="nextSection()">
           <i class="fas fa-arrow-right">&rsaquo;</i>
         </button>
       </div>
+
+      <!-- Section 1: What Is Phishing -->
+      <div id="section-1" class="learning-section active">
+        <h1 class="section-heading">What Is Phishing, Exactly?</h1>
+        <div class="fade-in-content text-center">
+          <img
+            src="../assets/images/phishing_overview.webp"
+            alt="Phishing Overview"
+            class="phishing-image"
+            style="max-width: 100%; max-height: 50vh; height: auto; width: auto"
+          />
+        </div>
+        <p class="fade-in-content" style="padding: 20px">
+          <strong>Phishing</strong> is a type of online scam where attackers
+          impersonate legitimate institutions through <strong>email</strong>,
+          <strong>phone</strong>, or <strong>text messages</strong> to lure
+          individuals into providing sensitive information, such as
+          <em>personally identifiable information (PII)</em>,
+          <em>banking</em> and <em>credit card details</em>, and
+          <em>passwords</em>.
+
+          <br /><br />
+
+          These attacks can have
+          <span style="color: #dc3545; font-weight: bold">
+            serious consequences</span
+          >, leading to <strong>identity theft</strong>,
+          <strong>financial loss</strong>, and
+          <strong>unauthorized access</strong> to both personal and corporate
+          data.
+
+          <br /><br />
+
+          The term <strong>“phishing”</strong> refers to an attempt to steal
+          sensitive information, like usernames, passwords, credit card numbers,
+          or bank account information. Attackers then use or sell this stolen
+          information for illegal gain. By pretending to be a trustworthy source
+          with an enticing request, an attacker aims to trick the victim—much
+          like a fisherman uses bait to catch a fish.
+
+          <br /><br />
+
+          <p
+          class="fade-in-content"
+          style="
+            padding: 10px;
+            font-size: 1rem;
+            text-align: center;
+            line-height: 1.6;
+            background-color: rgba(36, 88, 139, 0.2);
+            border-radius: 10px;
+          "
+        >
+          Remember: <strong>If
+            something looks suspicious, it's best not to click it!
+        </p>
+        </p>
+      </div>
+
+      <!-- Section 2: Phishing Statistics Over the Last 5 Years -->
+      <div id="section-2" class="learning-section">
+        <h1 class="section-heading">Phishing Attack Over the Last 5 Years</h1>
+        <p class="fade-in-content" style="padding: 20px">
+          Over the last five years, phishing attacks have surged dramatically,
+          posing increasingly severe threats to individuals and organizations
+          worldwide. Approximately
+          <strong>3.4 billion phishing emails</strong> are sent daily,
+          showcasing the enormous scale of this cyber threat.
+          <span style="text-decoration: underline">57% of organizations</span>
+          report encountering phishing attempts weekly or daily. Such numbers
+          emphasize the growing need for heightened vigilance and proactive
+          security measures.
+        </p>
+        <div
+          class="chart-container fade-in-content text-center"
+          style="display: flex; justify-content: center"
+        >
+          <canvas
+            id="phishingChart"
+            style="max-width: 80%; max-height: 40vh"
+          ></canvas>
+        </div>
+        <script>
+          const ctx = document.getElementById("phishingChart").getContext("2d");
+          const phishingChart = new Chart(ctx, {
+            type: "line",
+            data: {
+              labels: ["2019", "2020", "2021", "2022", "2023"],
+              datasets: [
+                {
+                  label: "Number of Phishing Attacks (in millions)",
+                  data: [114, 241, 323, 507, 1025],
+                  backgroundColor: "rgba(0, 123, 255, 0.2)",
+                  borderColor: "rgba(0, 123, 255, 1)",
+                  borderWidth: 2,
+                  fill: true,
+                },
+              ],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              scales: {
+                y: {
+                  beginAtZero: true,
+                },
+              },
+            },
+          });
+        </script>
+      </div>
+
+      <!-- Section 3: Top-Targeted Brand Statistics -->
+      <div id="section-3" class="learning-section">
+        <h1 class="section-heading">Top-Targeted Brand In Phishing</h1>
+        <p class="fade-in-content" style="padding: 20px; font-weight: 500">
+          During Q3 2024, the top five brands targeted by phishing attacks were
+          major tech giants. These brands were selected by cybercriminals
+          because of their vast user bases and the valuable information they
+          manage. <strong>Microsoft (61%)</strong>, followed by Apple and
+          Google, were among the most frequently impersonated brands,
+          demonstrating the need for users of these platforms to be particularly
+          vigilant.
+        </p>
+        <div
+          class="chart-container fade-in-content"
+          style="display: flex; justify-content: center"
+        >
+          <canvas
+            id="brandChart"
+            style="max-width: 80%; max-height: 40vh"
+          ></canvas>
+        </div>
+        <script>
+          const ctxBrand = document
+            .getElementById("brandChart")
+            .getContext("2d");
+          const brandChart = new Chart(ctxBrand, {
+            type: "pie",
+            data: {
+              labels: [
+                "Microsoft (61%)",
+                "Apple (12%)",
+                "Google (7%)",
+                "Facebook(3%)",
+                "WhatsApp (1.2%)",
+              ],
+              datasets: [
+                {
+                  label: "Top-Targeted Brands in Phishing Campaigns",
+                  data: [61, 12, 7, 3, 1.2],
+                  backgroundColor: [
+                    "rgba(0, 123, 255, 0.7)",
+                    "rgba(255, 99, 132, 0.7)",
+                    "rgba(255, 206, 86, 0.7)",
+                    "rgba(75, 192, 192, 0.7)",
+                    "rgba(153, 102, 255, 0.7)",
+                  ],
+                  borderWidth: 1,
+                },
+              ],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  position: "top",
+                },
+              },
+            },
+          });
+        </script>
+      </div>
+
+      <!-- Section 4: Most Popular Phishing Attack Methods -->
+      <div id="section-4" class="learning-section">
+        <h1 class="section-heading">Most Popular Phishing Attack Methods</h1>
+        <p class="fade-in-content" style="padding: 20px">
+          Cybercriminals employ a variety of phishing techniques, with some
+          methods proving more popular and effective than others. The most
+          widely used tactic is <strong>Email Phishing (54%)</strong>, where
+          attackers send fraudulent emails to a broad audience. More targeted
+          methods, such as Spear Phishing and Smishing, also play significant
+          roles. Understanding these tactics helps us better prepare and protect
+          ourselves against cyber threats.
+        </p>
+        <div
+          class="chart-container fade-in-content text-center"
+          style="display: flex; justify-content: center"
+        >
+          <canvas
+            id="attackMethodsChart"
+            style="max-width: 80%; max-height: 40vh"
+          ></canvas>
+        </div>
+        <script>
+          const ctxAttackMethods = document
+            .getElementById("attackMethodsChart")
+            .getContext("2d");
+          const attackMethodsChart = new Chart(ctxAttackMethods, {
+            type: "bar",
+            data: {
+              labels: [
+                "Email Phishing",
+                "Spear Phishing",
+                "Smishing",
+                "Vishing",
+                "Clone Phishing",
+              ],
+              datasets: [
+                {
+                  label: "Percentage of Popular Phishing Methods",
+                  data: [54, 18, 12, 9, 7],
+                  backgroundColor: "rgba(75, 192, 192, 0.7)",
+                  borderColor: "rgba(75, 192, 192, 1)",
+                  borderWidth: 1,
+                },
+              ],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              scales: {
+                y: {
+                  beginAtZero: true,
+                  title: {
+                    display: true,
+                    text: "Percentage (%)",
+                  },
+                },
+                x: {
+                  title: {
+                    display: true,
+                    text: "Phishing Method",
+                  },
+                },
+              },
+            },
+          });
+        </script>
+      </div>
+
+      <!-- Section 5: Types of Phishing Attacks -->
+      <div id="section-5" class="learning-section">
+        <h1 class="section-heading">Types of Phishing Attacks</h1>
+
+        <p class="fade-in-content" style="padding: 20px">
+          As what have been shown in the most popular phishing attacks, phishing
+          comes in many deceptive forms. Understanding the different types is
+          crucial to staying vigilant and secure. Dive into the most common
+          types of phishing attacks below—illustrated to help you easily
+          recognize these threats.
+        </p>
+
+        <!-- Email Phishing Image -->
+        <div
+          class="fade-in-content text-center"
+          style="padding: 20px; animation: fadeInUp 1.5s ease-out"
+        >
+          <img
+            src="../assets/images/email-phishing.png"
+            alt="Email Phishing Example"
+            class="phishing-image"
+            style="
+              max-width: 100%;
+              max-height: 60vh;
+              height: auto;
+              width: auto;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <p style="font-style: italic; animation: fadeIn 2s ease-in-out 1s">
+            Email Phishing: The most common type of phishing, attackers send
+            fraudulent emails disguised as legitimate communication. Always
+            think twice before clicking on suspicious links.
+          </p>
+        </div>
+
+        <!-- Spear Phishing Image -->
+        <div
+          class="fade-in-content text-center"
+          style="padding: 20px; animation: fadeInUp 1.8s ease-out"
+        >
+          <img
+            src="../assets/images/spear.png"
+            alt="Spear Phishing Example"
+            class="phishing-image"
+            style="
+              max-width: 100%;
+              max-height: 60vh;
+              height: auto;
+              width: auto;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <p style="font-style: italic; animation: fadeIn 2s ease-in-out 1.3s">
+            Spear Phishing: Targeted attacks aimed at specific individuals or
+            companies. Attackers do their research to make their messages highly
+            convincing.
+          </p>
+        </div>
+
+        <!-- Smishing Image -->
+        <div
+          class="fade-in-content text-center"
+          style="padding: 20px; animation: fadeInUp 2s ease-out"
+        >
+          <img
+            src="../assets/images/smishing.png"
+            alt="Smishing Example"
+            class="phishing-image"
+            style="
+              max-width: 100%;
+              max-height: 60vh;
+              height: auto;
+              width: auto;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <p style="font-style: italic; animation: fadeIn 2s ease-in-out 1.6s">
+            Smishing: Phishing through SMS text messages. Always verify
+            unexpected texts asking for personal details.
+          </p>
+        </div>
+
+        <!-- Vishing Image -->
+        <div
+          class="fade-in-content text-center"
+          style="padding: 20px; animation: fadeInUp 2.2s ease-out"
+        >
+          <img
+            src="../assets/images/vishing.png"
+            alt="Vishing Example"
+            class="phishing-image"
+            style="
+              max-width: 100%;
+              max-height: 60vh;
+              height: auto;
+              width: auto;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <p style="font-style: italic; animation: fadeIn 2s ease-in-out 1.9s">
+            Vishing: Phishing over the phone, where attackers pose as legitimate
+            organizations to collect sensitive information. Be alert during
+            unsolicited calls.
+          </p>
+        </div>
+
+        <!-- Clone Phishing Image -->
+        <div
+          class="fade-in-content text-center"
+          style="padding: 20px; animation: fadeInUp 2.4s ease-out"
+        >
+          <img
+            src="../assets/images/cloning.webp"
+            alt="Clone Phishing Example"
+            class="phishing-image"
+            style="
+              max-width: 100%;
+              max-height: 60vh;
+              height: auto;
+              width: auto;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <p style="font-style: italic; animation: fadeIn 2s ease-in-out 2.2s">
+            Clone Phishing: Attackers replicate legitimate emails and resend
+            them to lure users into clicking malicious links or attachments.
+            Always double-check the sender’s identity.
+          </p>
+        </div>
+        <p
+        class="fade-in-content"
+        style="
+          padding: 10px;
+          font-size: 1rem;
+          animation: fadeIn 2s ease-out;
+          text-align: center;
+          line-height: 1.6;
+          background-color: rgba(36, 88, 139, 0.2);
+          border-radius: 10px;
+        "
+      >
+      <strong>Remember:</strong> Knowledge is power. Understanding these
+          types of phishing attacks is your first defense against them. <br>
+          <span style="color: red"
+            >Stay cautious, verify the unexpected, and always trust your
+            instincts!</span>
+     
+      </p>
+        
+      </div>
+
+      <!-- Section 6: How to Recognize Phishing Attacks -->
+      <div id="section-6" class="learning-section">
+        <h1 class="section-heading">How to Recognize Phishing Attacks</h1>
+
+        <p
+          class="fade-in-content"
+          style="padding: 20px; animation: fadeInUp 1s ease-out"
+        >
+          Recognizing phishing attacks is your best defense against falling
+          victim. Below are key signs that can help you identify a phishing
+          attempt quickly. Remember, when in doubt, always verify before you
+          click.
+        </p>
+
+        <ul
+          class="fade-in-content"
+          style="padding: 20px; animation: fadeIn 1.5s ease-out"
+        >
+          <li style="margin-bottom: 15px; animation: bounceIn 1.5s ease-out">
+            <strong style="color: var(--primary-color)"
+              >Suspicious Links:</strong
+            >
+            <span style="font-style: italic">Always hover over links</span> to
+            verify their destination before clicking. A legitimate email will
+            not try to hide its destination.
+          </li>
+
+          <li style="margin-bottom: 15px; animation: bounceIn 1.6s ease-out">
+            <strong style="color: var(--primary-color)"
+              >Generic Greetings:</strong
+            >
+            Phishing emails often use impersonal greetings like
+            <span style="font-weight: bold">"Dear Customer"</span> or
+            <span style="font-weight: bold">"Dear User"</span>. Companies you
+            trust will usually address you by your name.
+          </li>
+
+          <li style="margin-bottom: 15px; animation: bounceIn 1.7s ease-out">
+            <strong style="color: var(--primary-color)"
+              >Spelling and Grammar Errors:</strong
+            >
+            Legitimate companies take time to proofread their communications. Be
+            wary of emails containing
+            <span style="text-decoration: underline"
+              >spelling, punctuation, and grammatical errors</span
+            >.
+          </li>
+
+          <li style="margin-bottom: 15px; animation: bounceIn 1.8s ease-out">
+            <strong style="color: var(--primary-color)"
+              >Urgency or Threats:</strong
+            >
+            Phishing attacks often create a sense of urgency or fear. Watch out
+            for phrases like
+            <span style="font-weight: bold">"Immediate action required!"</span>
+            or
+            <span style="font-weight: bold"
+              >"Your account will be closed if you don’t respond"</span
+            >.
+          </li>
+
+          <li style="margin-bottom: 15px; animation: bounceIn 1.9s ease-out">
+            <strong style="color: var(--primary-color)"
+              >Unexpected Attachments:</strong
+            >
+            Attachments you weren’t expecting could be dangerous. If you’re
+            unsure,
+            <span style="font-style: italic">contact the sender directly</span>
+            before downloading anything.
+          </li>
+        </ul>
+        <p
+        class="fade-in-content"
+        style="
+          padding: 10px;
+          font-size: 1rem;
+          animation: fadeIn 2s ease-out;
+          text-align: center;
+          line-height: 1.6;
+          background-color: rgba(36, 88, 139, 0.2);
+          border-radius: 10px;
+        "
+      >
+      <strong>Tip:</strong> Stay alert, think before you click, and
+      <span style="color: red"
+        >never provide personal information unless you're absolutely sure of
+        the source.</span
+      ><br>
+      Trust your instincts—if something feels off, it probably is.
+      </p>
+        
+      </div>
+
+<!-- Merged Section 7: Preventing & Responding to Phishing Attacks -->
+<div id="section-7" class="learning-section">
+  <h1 class="section-heading">Preventing & Responding to Phishing Attacks</h1>
+
+  <div class="fade-in-content text-center" style="margin-bottom: 30px;">
+    <img
+      src="../assets/images/anti-phishing.jpg"
+      alt="Security Tips"
+      class="phishing-image"
+      style="max-width: 60%; height: auto; border-radius: 10px; box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3); transform: scale(1); transition: transform 0.3s;"
+      onmouseover="this.style.transform='scale(1.05)';"
+      onmouseout="this.style.transform='scale(1)';"
+    />
+  </div>
+
+  <div class="fade-in-content" style="padding: 20px; color: var(--white-color);">
+    <h2 style="font-weight: bold; color: var(--primary-color);">How to Stay Ahead of Phishing Scams</h2>
+    <p>
+      Phishing attacks are becoming increasingly sophisticated, but with the right knowledge, you can protect yourself. Below are some effective strategies to stay ahead of these online threats.
+    </p>
+    <ul style="padding: 20px; line-height: 1.8;">
+      <li>
+        <strong>Verify the Source:</strong> Always double-check the sender's email address or phone number. Attackers often use addresses that look legitimate but contain subtle errors.
+      </li>
+      <li>
+        <strong>Use Two-Factor Authentication (2FA):</strong> Adding an extra layer of security makes it much harder for attackers to gain access, even if they manage to steal your password.
+      </li>
+      <li>
+        <strong>Keep Software Up-to-Date:</strong> Regularly update your operating system, antivirus, and apps to close any vulnerabilities that attackers could exploit.
+      </li>
+      <li>
+        <strong>Don't Click on Unknown Links:</strong> Avoid clicking on links from unknown or unsolicited messages. Always verify the legitimacy of the link before interacting with it.
+      </li>
+      <li>
+        <strong>Educate Yourself and Others:</strong> Stay informed about new phishing techniques and share this knowledge with friends and family. Together, we can help prevent these attacks.
+      </li>
+    </ul>
+  </div>
+
+  <div class="fade-in-content text-center" style="margin-bottom: 30px;">
+    <img
+      src="../assets/images/report.png"
+      alt="Reporting Phishing"
+      class="phishing-image"
+      style="max-width: 60%; height: auto; border-radius: 10px; box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3); transform: scale(1); transition: transform 0.3s;"
+      onmouseover="this.style.transform='scale(1.05)';"
+      onmouseout="this.style.transform='scale(1)';"
+    />
+
+  </div>
+  <div class="fade-in-content" style="padding: 20px; color: var(--white-color);">
+    <h2 style="font-weight: bold; color: var(--primary-color);">What to Do If You've Been Targeted</h2>
+    <p>
+      If you suspect you've been a victim of phishing, it's important to act quickly to minimize potential damage. Here are the immediate steps to take:
+    </p>
+    <ul style="padding: 20px; line-height: 1.8;">
+      <li>
+        <strong>Change Your Passwords:</strong> Immediately change the passwords for any accounts that might be compromised, starting with the most sensitive ones.
+      </li>
+      <li>
+        <strong>Notify Your Bank:</strong> Contact your bank if any financial information has been compromised. They can help you monitor your accounts for unauthorized activity.
+      </li>
+      <li>
+        <strong>Report the Phishing Attempt:</strong> Report the phishing attempt to your email provider, IT department, or any relevant authority. This helps prevent further attacks.
+      </li>
+      <li>
+        <strong>Run an Antivirus Scan:</strong> Use trusted antivirus software to scan your device for malware that may have been installed through the phishing attack.
+      </li>
+    </ul>
+  </div>
+
+  
+
+  <p class="fade-in-content" style="padding: 20px; text-align: center; line-height: 1.8; background-color: rgba(36, 88, 139, 0.1); border-radius: 10px;">
+    Phishing attacks can be prevented with proactive measures and swift action. Stay informed, stay alert, and don't hesitate to take quick action if you find yourself a target. Together, we can create a safer online environment.
+  </p>
+</div>
+
+
+
+
     </div>
 
     <footer
@@ -250,7 +701,7 @@
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
     <script>
       let currentSection = 1;
-      const totalSections = 5;
+      const totalSections = 7;
 
       function showSection(index) {
         if (index < 1 || index > totalSections) return;
