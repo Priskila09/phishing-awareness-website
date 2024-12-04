@@ -12,8 +12,15 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
       <div class="container-fluid">
-        <a class="navbar-brand fw-bold text-primary" href="index.html"
-          >Phishing Awareness</a
+        <a
+          class="navbar-brand fw-bold text-primary"
+          href="index.html"
+          style="
+            font-family: 'Offside', sans-serif;
+            font-weight: 400;
+            font-style: normal;
+          "
+          >PhishInfo</a
         >
         <button
           class="navbar-toggler"
@@ -161,7 +168,6 @@
         </ul>
       </div>
 
-      <!-- Section 5: What to Do If You Become a Victim -->
       <div id="section-5" class="learning-section">
         <h1 class="section-heading">
           What to Do If You Become a Victim of Phishing
@@ -185,7 +191,6 @@
         </ul>
       </div>
 
-      <!-- Navigation Buttons with Section Numbers -->
       <div class="section-buttons">
         <button class="btn btn-primary" id="prevBtn" onclick="prevSection()">
           <i class="fas fa-arrow-left">&lsaquo;</i>
@@ -253,18 +258,15 @@
         const current = document.getElementById(`section-${currentSection}`);
         const next = document.getElementById(`section-${index}`);
 
-        // Fade out the current section
         current.classList.remove("active");
         current.style.opacity = 0;
 
-        // Delay showing the next section to allow for smooth transition
         setTimeout(() => {
           current.style.display = "none";
           next.style.display = "block";
           next.style.opacity = 1;
           next.classList.add("active");
 
-          // Trigger fade-in for each content element in the next section
           const fadeInElements = next.querySelectorAll(".fade-in-content");
           fadeInElements.forEach((element) => {
             setTimeout(() => {
@@ -274,7 +276,6 @@
 
           currentSection = index;
 
-          // Update buttons state
           updateButtonsState();
         }, 500);
       }
@@ -292,12 +293,10 @@
       }
 
       function updateButtonsState() {
-        // Disable/enable previous and next buttons
         document.getElementById("prevBtn").disabled = currentSection === 1;
         document.getElementById("nextBtn").disabled =
           currentSection === totalSections;
 
-        // Update the active state of the section buttons
         const buttons = document.querySelectorAll(".btn-section-number");
         buttons.forEach((button, index) => {
           if (index + 1 === currentSection) {
@@ -308,7 +307,6 @@
         });
       }
 
-      // Initialize the first section as visible
       showSection(currentSection);
     </script>
   </body>
