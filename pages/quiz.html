@@ -6,22 +6,13 @@
     <title>Phishing Awareness Quiz</title>
 
     <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../styles/main.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
       integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOM0u/WhlsPZ5zPT5F6DbSR3WnE3tZn5p79ALZ7k"
       crossorigin="anonymous"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      body {
-        font-family: "Orbitron", sans-serif;
-      }
-    </style>
   </head>
   <body>
     <!-- Navbar -->
@@ -86,20 +77,64 @@
           >Get Started</a
         >
       </div>
+      <br />
     </div>
-
-    <!-- Footer -->
+    <div class="history-container">
+      <p>History</p>
+      <button id="clearHistoryBtn" class="btn btn-danger">Clear History</button>
+      <ul id="scoreHistory"></ul>
+    </div>
+    </div>
     <footer
-      class="text-center text-lg-start mt-5"
-      style="background-color: #343a40; color: white; padding: 20px 0"
+      class="text-center text-lg-start"
+      style="
+        background-color: #1e3246;
+        color: white;
+        padding: 10px 0;
+        margin: 0;
+      "
     >
-      <div class="container p-4">
-        <p>&copy; 2024 Phishing Awareness. All Rights Reserved.</p>
+      <div class="container p-1">
+        <h5>Stay Vigilant, Stay Secure</h5>
+        <p>&copy; 2024 PhishInfo. All Rights Reserved.</p>
       </div>
     </footer>
 
     <!-- Bootstrap JS -->
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
     <script src="../assets/js/scripts.js"></script>
-  </body>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+      const scoreHistoryContainer = document.getElementById("scoreHistory");
+      const clearHistoryBtn = document.getElementById("clearHistoryBtn");
+      const history = JSON.parse(localStorage.getItem("quizHistory")) || [];
+  
+      if (history.length > 0) {
+        history.forEach((item, index) => {
+          const listItem = document.createElement("li");
+          // listItem.textContent = Score: ${entry.score} - Date: ${entry.date};
+          listItem.innerHTML = `
+                      <strong>Quiz ${index + 1}</strong><br>
+                      Correct Answers: ${item.correctAnswers}<br>
+                      Incorrect Answers: ${10 - item.correctAnswers}<br>
+                      Date: ${item.date}
+                  `;
+          scoreHistoryContainer.appendChild(listItem);
+        });
+      } else {
+        scoreHistoryContainer.innerHTML = "<li>No quiz history available</li>";
+      }
+  
+          // Handle the clear history button click
+          clearHistoryBtn.addEventListener("click", function() {
+          // Remove quiz history from localStorage
+          localStorage.removeItem("quizHistory");
+  
+          // Update the UI to reflect the empty history
+          scoreHistoryContainer.innerHTML = "<li>No quiz history available</li>";
+        });
+      });
+
+    </script>
+      </body>
 </html>

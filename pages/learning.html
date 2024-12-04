@@ -6,22 +6,7 @@
     <title>Phishing Awareness Learning</title>
 
     <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="../assets/css/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-      integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOM0u/WhlsPZ5zPT5F6DbSR3WnE3tZn5p79ALZ7k"
-      crossorigin="anonymous"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      body {
-        font-family: "Orbitron", sans-serif;
-      }
-    </style>
+    <link rel="stylesheet" href="../styles/main.css" />
   </head>
   <body>
     <!-- Navbar -->
@@ -56,165 +41,275 @@
               <a class="nav-link" href="quiz.html">Quiz</a>
             </li>
           </ul>
-          <form class="d-flex" onsubmit="return performSearch(event)">
-            <input
-              id="searchInput"
-              class="form-control me-2"
-              type="search"
-              placeholder="Search"
-              aria-label="Search"
-            />
-            <button class="btn btn-outline-primary" type="submit">
-              Search
-            </button>
-          </form>
         </div>
       </div>
     </nav>
 
-    <!-- Learning Content -->
-    <div class="container mt-5">
-      <h1 class="text-center">Phishing Awareness Learning Page</h1>
-      <p>
-        Phishing is a type of online scam where attackers impersonate legitimate
-        institutions via email, phone, or text message to lure individuals into
-        providing sensitive information such as personally identifiable
-        information, banking, and credit card details, and passwords. These
-        attacks can have serious consequences, leading to identity theft,
-        financial loss, and unauthorized access to personal and corporate
-        information.
-      </p>
+    <div class="container mt-5 content-wrapper">
+      <!-- Section 1: What Is Phishing -->
+      <div id="section-1" class="learning-section active">
+        <h1 class="section-heading">What Is Phishing, Exactly?</h1>
+        <div class="text-center fade-in-content">
+          <img
+            src="../assets/images/phishing_overview.jpg"
+            alt="Phishing Overview"
+            class="phishing-image"
+          />
+        </div>
+        <p class="fade-in-content">
+          Phishing is a type of online scam where attackers impersonate
+          legitimate institutions via email, phone, or text message to lure
+          individuals into providing sensitive information such as personally
+          identifiable information, banking, and credit card details, and
+          passwords. These attacks can have serious consequences, leading to
+          identity theft, financial loss, and unauthorized access to personal
+          and corporate information.
+        </p>
+      </div>
 
-      <h2>Types of Phishing Attacks</h2>
-      <ul>
-        <li>
-          <strong>Email Phishing:</strong> The most common type of phishing
-          where attackers send fraudulent emails designed to look like they come
-          from legitimate sources. The emails often include a call to action,
-          such as clicking a link or downloading an attachment.
-        </li>
-        <li>
-          <strong>Spear Phishing:</strong> Targeted phishing attacks that focus
-          on a specific individual or organization. Attackers tailor their
-          messages based on information gathered about the target, making the
-          attack seem more credible.
-        </li>
-        <li>
-          <strong>Smishing:</strong> Phishing attempts that use SMS text
-          messages to deceive recipients into revealing personal information.
-          These messages often contain links to fraudulent websites or request
-          sensitive information directly.
-        </li>
-        <li>
-          <strong>Vishing:</strong> Phishing attacks that take place over phone
-          calls, where the attackers pretend to be from legitimate
-          organizations, such as a bank or tech support, and request personal
-          information.
-        </li>
-        <li>
-          <strong>Clone Phishing:</strong> A type of phishing where attackers
-          create a near-identical replica of a previously delivered legitimate
-          email and then resend it with malicious links or attachments.
-        </li>
-      </ul>
+      <!-- Section 2: Types of Phishing Attacks -->
+      <div id="section-2" class="learning-section">
+        <h1 class="section-heading">Types of Phishing Attacks</h1>
+        <div class="video-container fade-in-content">
+          <iframe
+            src="https://youtu.be/bGc5lGxzMQw?si=zeTrG6otgnmfdTqJ"
+            title="Phishing Attack Types"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <ul class="fade-in-content">
+          <li>
+            <strong>Email Phishing:</strong> The most common type of phishing
+            where attackers send fraudulent emails designed to look like they
+            come from legitimate sources.
+          </li>
+          <li>
+            <strong>Spear Phishing:</strong> Targeted phishing attacks that
+            focus on a specific individual or organization.
+          </li>
+          <li>
+            <strong>Smishing:</strong> Phishing attempts that use SMS text
+            messages to deceive recipients into revealing personal information.
+          </li>
+          <li>
+            <strong>Vishing:</strong> Phishing attacks that take place over
+            phone calls, where attackers pretend to be from legitimate
+            organizations.
+          </li>
+          <li>
+            <strong>Clone Phishing:</strong> A type of phishing where attackers
+            create a near-identical replica of a previously delivered legitimate
+            email.
+          </li>
+        </ul>
+      </div>
 
-      <h2>How to Recognize Phishing Attacks</h2>
-      <ul>
-        <li>
-          <strong>Suspicious Links:</strong> Always hover over links to verify
-          their destination before clicking. Phishing emails often use
-          misleading links that appear legitimate but actually lead to
-          fraudulent sites.
-        </li>
-        <li>
-          <strong>Generic Greetings:</strong> Phishing emails often use generic
-          greetings like "Dear Customer" or "Dear User" instead of addressing
-          you by name.
-        </li>
-        <li>
-          <strong>Spelling and Grammar Errors:</strong> Many phishing emails
-          contain spelling, punctuation, and grammatical errors. Legitimate
-          companies usually have a proofing process for their communications.
-        </li>
-        <li>
-          <strong>Urgency or Threats:</strong> Phishing attacks often create a
-          sense of urgency or fear to manipulate victims into acting quickly
-          without considering the authenticity of the message.
-        </li>
-        <li>
-          <strong>Unexpected Attachments:</strong> Emails with unexpected
-          attachments should be treated with caution. These attachments can
-          contain malware that compromises your device or personal data.
-        </li>
-      </ul>
+      <!-- Section 3: How to Recognize Phishing Attacks -->
+      <div id="section-3" class="learning-section">
+        <h1 class="section-heading">How to Recognize Phishing Attacks</h1>
+        <ul class="fade-in-content">
+          <li>
+            <strong>Suspicious Links:</strong> Always hover over links to verify
+            their destination before clicking.
+          </li>
+          <li>
+            <strong>Generic Greetings:</strong> Phishing emails often use
+            generic greetings like "Dear Customer" or "Dear User".
+          </li>
+          <li>
+            <strong>Spelling and Grammar Errors:</strong> Many phishing emails
+            contain spelling, punctuation, and grammatical errors.
+          </li>
+          <li>
+            <strong>Urgency or Threats:</strong> Phishing attacks often create a
+            sense of urgency or fear.
+          </li>
+          <li>
+            <strong>Unexpected Attachments:</strong> Emails with unexpected
+            attachments should be treated with caution.
+          </li>
+        </ul>
+      </div>
 
-      <h2>How to Protect Yourself from Phishing Attacks</h2>
-      <ul>
-        <li>
-          <strong>Verify the Source:</strong> Always verify the sender's email
-          address or phone number before responding to any suspicious message.
-          Do not trust messages that ask for personal or financial information.
-        </li>
-        <li>
-          <strong>Use Two-Factor Authentication (2FA):</strong> Enabling 2FA for
-          your accounts adds an extra layer of security, making it more
-          difficult for attackers to access your information.
-        </li>
-        <li>
-          <strong>Keep Software Up-to-Date:</strong> Ensure that your operating
-          system, antivirus, and all applications are updated regularly to
-          reduce vulnerabilities that attackers can exploit.
-        </li>
-        <li>
-          <strong>Do Not Click Unknown Links:</strong> Avoid clicking links from
-          unknown or unsolicited messages. If you are unsure about the
-          legitimacy of a link, go directly to the organization's website.
-        </li>
-        <li>
-          <strong>Educate Yourself and Others:</strong> Stay informed about the
-          latest phishing techniques and educate those around you on how to
-          recognize phishing attempts. Awareness is one of the best defenses
-          against phishing attacks.
-        </li>
-      </ul>
+      <!-- Section 4: How to Prevent Phishing -->
+      <div id="section-4" class="learning-section">
+        <h1 class="section-heading">How to Prevent Phishing</h1>
+        <ul class="fade-in-content">
+          <li>
+            <strong>Verify the Source:</strong> Always verify the sender's email
+            address or phone number before responding to any suspicious message.
+          </li>
+          <li>
+            <strong>Use Two-Factor Authentication (2FA):</strong> Adds an extra
+            layer of security to your accounts.
+          </li>
+          <li>
+            <strong>Keep Software Up-to-Date:</strong> Ensure that your
+            operating system, antivirus, and applications are regularly updated
+            to prevent vulnerabilities.
+          </li>
+          <li>
+            <strong>Don't Click Unknown Links:</strong> Avoid clicking links
+            from unknown or unsolicited messages.
+          </li>
+          <li>
+            <strong>Educate Yourself and Others:</strong> Stay informed about
+            phishing techniques and educate those around you.
+          </li>
+        </ul>
+      </div>
 
-      <h2>What to Do If You Fall Victim to Phishing</h2>
-      <p>
-        If you think you may have fallen victim to a phishing attack, act
-        quickly:
-      </p>
-      <ul>
-        <li>
-          Immediately change the passwords of the affected accounts, as well as
-          any other accounts using similar credentials.
-        </li>
-        <li>
-          Notify your bank if financial information has been compromised, and
-          monitor your accounts for unauthorized transactions.
-        </li>
-        <li>
-          Report the phishing attempt to the appropriate authorities, such as
-          your email provider or IT department.
-        </li>
-        <li>
-          Use antivirus software to scan your device for malware that may have
-          been downloaded during the attack.
-        </li>
-      </ul>
+      <!-- Section 5: What to Do If You Become a Victim -->
+      <div id="section-5" class="learning-section">
+        <h1 class="section-heading">
+          What to Do If You Become a Victim of Phishing
+        </h1>
+        <ul class="fade-in-content">
+          <li>
+            Change your passwords immediately, particularly for affected
+            accounts.
+          </li>
+          <li>
+            Notify your bank if financial information has been compromised and
+            monitor for unauthorized transactions.
+          </li>
+          <li>
+            Report the phishing attempt to your email provider or IT department.
+          </li>
+          <li>
+            Run an antivirus scan on your device to ensure no malware was
+            installed.
+          </li>
+        </ul>
+      </div>
+
+      <!-- Navigation Buttons with Section Numbers -->
+      <div class="section-buttons">
+        <button class="btn btn-primary" id="prevBtn" onclick="prevSection()">
+          <i class="fas fa-arrow-left">&lsaquo;</i>
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(1)"
+        >
+          1
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(2)"
+        >
+          2
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(3)"
+        >
+          3
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(4)"
+        >
+          4
+        </button>
+        <button
+          class="btn btn-section-number btn-secondary"
+          onclick="showSection(5)"
+        >
+          5
+        </button>
+        <button class="btn btn-primary" id="nextBtn" onclick="nextSection()">
+          <i class="fas fa-arrow-right">&rsaquo;</i>
+        </button>
+      </div>
     </div>
 
-    <!-- Footer -->
     <footer
-      class="text-center text-lg-start mt-5"
-      style="background-color: #343a40; color: white; padding: 20px 0"
+      class="text-center text-lg-start"
+      style="
+        background-color: #1e3246;
+        color: white;
+        padding: 10px 0;
+        margin: 0;
+      "
     >
-      <div class="container p-4">
-        <p>&copy; 2024 Phishing Awareness. All Rights Reserved.</p>
+      <div class="container p-1">
+        <h5>Stay Vigilant, Stay Secure</h5>
+        <p>&copy; 2024 PhishInfo. All Rights Reserved.</p>
       </div>
     </footer>
 
     <!-- Bootstrap JS -->
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
-    <script src="../assets/js/scripts.js"></script>
+    <script>
+      let currentSection = 1;
+      const totalSections = 5;
+
+      function showSection(index) {
+        if (index < 1 || index > totalSections) return;
+
+        const current = document.getElementById(`section-${currentSection}`);
+        const next = document.getElementById(`section-${index}`);
+
+        // Fade out the current section
+        current.classList.remove("active");
+        current.style.opacity = 0;
+
+        // Delay showing the next section to allow for smooth transition
+        setTimeout(() => {
+          current.style.display = "none";
+          next.style.display = "block";
+          next.style.opacity = 1;
+          next.classList.add("active");
+
+          // Trigger fade-in for each content element in the next section
+          const fadeInElements = next.querySelectorAll(".fade-in-content");
+          fadeInElements.forEach((element) => {
+            setTimeout(() => {
+              element.classList.add("visible");
+            }, 100);
+          });
+
+          currentSection = index;
+
+          // Update buttons state
+          updateButtonsState();
+        }, 500);
+      }
+
+      function nextSection() {
+        if (currentSection < totalSections) {
+          showSection(currentSection + 1);
+        }
+      }
+
+      function prevSection() {
+        if (currentSection > 1) {
+          showSection(currentSection - 1);
+        }
+      }
+
+      function updateButtonsState() {
+        // Disable/enable previous and next buttons
+        document.getElementById("prevBtn").disabled = currentSection === 1;
+        document.getElementById("nextBtn").disabled =
+          currentSection === totalSections;
+
+        // Update the active state of the section buttons
+        const buttons = document.querySelectorAll(".btn-section-number");
+        buttons.forEach((button, index) => {
+          if (index + 1 === currentSection) {
+            button.classList.add("active");
+          } else {
+            button.classList.remove("active");
+          }
+        });
+      }
+
+      // Initialize the first section as visible
+      showSection(currentSection);
+    </script>
   </body>
 </html>

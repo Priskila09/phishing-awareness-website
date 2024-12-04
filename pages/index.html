@@ -3,32 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Phishing Awareness</title>
+    <title>PhishInfo - Home</title>
+
     <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../styles/main.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
       integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOM0u/WhlsPZ5zPT5F6DbSR3WnE3tZn5p79ALZ7k"
       crossorigin="anonymous"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      body {
-        font-family: "Orbitron", sans-serif;
-      }
-    </style>
   </head>
   <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
-      <div class="container-fluid">
-        <a class="navbar-brand fw-bold text-primary" href="index.html"
-          >Phishing Awareness</a
+      <div class="container-fluid" style="margin-bottom: 0">
+        <a
+          class="navbar-brand fw-bold text-primary"
+          href="index.html"
+          style="
+            font-family: 'Offside', sans-serif;
+            font-weight: 400;
+            font-style: normal;
+          "
+          >PhishInfo</a
         >
         <button
           class="navbar-toggler"
@@ -56,8 +54,9 @@
               <a class="nav-link" href="quiz.html">Quiz</a>
             </li>
           </ul>
-          <form class="d-flex">
+          <form class="d-flex" onsubmit="return performSearch(event)">
             <input
+              id="searchInput"
               class="form-control me-2"
               type="search"
               placeholder="Search"
@@ -71,114 +70,36 @@
       </div>
     </nav>
 
-    <!-- Main Content -->
-    <div class="container mt-5">
-      <div
-        class="jumbotron text-center"
-        style="
-          background: url('../assets/images/phishing-awareness.jpg') no-repeat
-            center center;
-          background-size: cover;
-          color: white;
-          border-radius: 10px;
-          padding: 4rem;
-        "
-      >
-        <h1 class="display-4 fw-bold">Welcome to Phishing Awareness!</h1>
-        <p class="lead">
-          Learn how to identify and protect yourself from phishing attacks.
-        </p>
-        <hr class="my-4" style="border-color: #f8f9fa" />
-        <p>
-          Phishing is a type of online scam where attackers trick you into
-          giving them personal information like passwords, credit card numbers,
-          or other sensitive data.
-        </p>
-        <a
-          class="btn btn-primary btn-lg mt-3"
-          href="learning.html"
-          role="button"
-          >Start Learning</a
-        >
-      </div>
-    </div>
-
-    <!-- Features Section -->
-    <div class="container features mt-5">
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div
-            class="feature-box text-center p-4 shadow-sm"
-            style="
-              background-color: #ffffff;
-              border-radius: 10px;
-              transition: transform 0.3s, box-shadow 0.3s;
-            "
-          >
-            <i class="bi bi-eye" style="font-size: 2rem; color: #007bff"></i>
-            <h3 class="mt-3">Learn to Recognize Phishing</h3>
-            <p>
-              Understand different types of phishing attacks and how they work.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div
-            class="feature-box text-center p-4 shadow-sm"
-            style="
-              background-color: #ffffff;
-              border-radius: 10px;
-              transition: transform 0.3s, box-shadow 0.3s;
-            "
-          >
-            <i
-              class="bi bi-shield-lock"
-              style="font-size: 2rem; color: #007bff"
-            ></i>
-            <h3 class="mt-3">Protect Yourself</h3>
-            <p>
-              Get practical tips on how to protect your personal information and
-              stay safe.
-            </p>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div
-            class="feature-box text-center p-4 shadow-sm"
-            style="
-              background-color: #ffffff;
-              border-radius: 10px;
-              transition: transform 0.3s, box-shadow 0.3s;
-            "
-          >
-            <i
-              class="bi bi-question-circle"
-              style="font-size: 2rem; color: #007bff"
-            ></i>
-            <h3 class="mt-3">Test Your Knowledge</h3>
-            <p>
-              Take our interactive quiz to see how well you can spot phishing
-              scams.
-            </p>
-          </div>
+    <!-- Main Header with Overlay -->
+    <header class="main-header">
+      <div class="overlay">
+        <div class="container">
+          <h1>Welcome to PhishInfo</h1>
+          <p>
+            Where you can learn how to identify and protect yourself from
+            phishing attacks.
+          </p>
+          <a class="btn btn-primary" href="learning.html">Start Learning</a>
         </div>
       </div>
-    </div>
+    </header>
 
-    <!-- Footer -->
     <footer
-      class="text-center text-lg-start mt-5"
-      style="background-color: #343a40; color: white; padding: 20px 0"
+      class="text-center text-lg-start"
+      style="
+        background-color: #1e3246;
+        color: white;
+        padding: 10px 0;
+        margin: 0;
+      "
     >
-      <div class="container p-4">
-        <p>&copy; 2024 Phishing Awareness. All Rights Reserved.</p>
+      <div class="container p-1">
+        <h5>Stay Vigilant, Stay Secure</h5>
+        <p>&copy; 2024 PhishInfo. All Rights Reserved.</p>
       </div>
     </footer>
 
-    <!-- Bootstrap JS and Popper.js (local) -->
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Link to custom JS (if needed) -->
-    <script src="assets/js/custom.js"></script>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/scripts.js"></script>
   </body>
 </html>
